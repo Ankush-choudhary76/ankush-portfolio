@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ankush Choudhary | AI/ML Engineer & Software Developer</title>
+<meta name="description" content="Explore Ankush Choudhary’s work on C++ inference servers, multimodal search, computer vision for Indian roads and healthcare AI. Based in Jaipur, India.">
+<link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'dark'}catch{}</script>
+<link rel="stylesheet" href="lab.css"><script type="module" src="terrain.js"></script><script type="module" src="lab.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="#home" aria-label="Ankush Choudhary home"><img src="logo.svg" alt="" width="60" height="38"></a>
+<nav id="links" aria-label="Main"><a href="#home" aria-current="location">Home</a><a href="#lab">Agent Lab</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div class="tools"><button id="theme" class="icon" aria-label="Toggle color theme"></button>
+<a class="btn small" href="Ankush-Choudhary-Resume.pdf" download>Resume <i data-icon="download"></i></a>
+<button class="icon" id="menu" aria-controls="links" aria-expanded="false" aria-label="Navigation menu"><i data-icon="menu"></i></button></div>
+</div></header>
+<main id="main">
+<section id="home">
+<div id="land"><canvas aria-hidden="true"></canvas></div>
+<div class="wrap hero">
+<div class="intro">
+<div class="kicker">Hello, I'm</div>
+<h1>Ankush<br>Choudhary<span>.</span></h1>
+<h2>AI/ML Engineer &amp; Software Developer</h2>
+<p>I build AI agents, retrieval systems and computer vision tools, from the model to the API.</p>
+<div class="actions"><a class="btn primary" href="#projects"><i data-icon="layers"></i>View projects</a><button class="btn ask"><i data-icon="spark"></i>Ask Ankush</button></div>
+<div class="social">
+<a href="https://github.com/Ankush-choudhary76" aria-label="GitHub" title="GitHub"><i data-icon="github"></i></a>
+<a href="https://www.linkedin.com/in/ankush-choudhary-537939372/" aria-label="LinkedIn" title="LinkedIn"><i data-icon="linkedin"></i></a>
+<a href="mailto:ankushchoudhary8302@gmail.com" aria-label="Email Ankush" title="Email"><i data-icon="mail"></i></a>
+<span><i data-icon="pin"></i>Jaipur, India</span>
+</div>
+</div>
+<button id="motion" class="icon" aria-label="Pause animation"></button>
+</div></section>
+<section id="lab" class="block wrap">
+<div class="sectiontop"><h2>Agent Lab<span>.</span></h2><div id="runstatus">Ready to run</div></div>
+<p class="lead">Ask about my work, check a job description or run one of my MCP tools.</p>
+<div class="modes" role="group" aria-label="Agent Lab modes">
+<button data-mode="ask" aria-pressed="true"><i data-icon="spark"></i>Ask Ankush</button>
+<button data-mode="match" aria-pressed="false"><i data-icon="brief"></i>Role match</button>
+<button data-mode="tools" aria-pressed="false"><i data-icon="code"></i>MCP tools</button>
+</div>
+<div class="labgrid">
+<div class="bench">
+<form id="labform">
+<div id="toolbox" hidden><label for="tool">Read-only tool</label><div class="select"><select id="tool"></select></div><p id="tooldesc"></p></div>
+<div id="inputbox"><label for="prompt" id="promptlabel">Ask a question</label>
+<textarea id="prompt" maxlength="600" rows="3" placeholder="How does Ankush use LangGraph?" required></textarea></div>
+<div id="suggestions"></div>
+<div id="providers"><label for="engine">Answer mode</label><div class="select"><select id="engine"><option value="search">Portfolio search</option><option value="local" disabled>On-device AI · Checking</option><option value="groq" disabled>Groq · Checking</option></select></div></div>
+<p id="notice"></p>
+<div class="submitbar"><button class="btn primary" id="run" type="submit">Ask Ankush</button><button id="reset" type="button">Clear</button></div>
+</form>
+</div>
+<div class="trace"><div class="tracehead"><strong>Execution trace</strong><span id="clock"></span></div>
+<ol id="events"></ol><div id="metrics"></div></div>
+</div>
+<div id="output" hidden tabindex="-1"></div>
+<div class="labbottom"><a href="#lab" id="showtools">Explore 7 MCP tools</a><a href="Ankush-Portfolio.zip" download>Download source</a></div>
+</section>
+<button class="btn ask quick" hidden><i data-icon="spark"></i>Ask Ankush</button>
+<section id="projects" class="block wrap">
+<div class="sectiontop"><h2>Selected projects<span>.</span></h2><a class="textlink" href="https://github.com/Ankush-choudhary76?tab=repositories"><i data-icon="github"></i>All repositories</a></div>
+<div id="cards"></div>
+</section>
+<section id="experience" class="block wrap split">
+<h2>Experience<span>.</span></h2>
+<div id="jobs"></div>
+</section>
+<section id="about" class="block wrap split">
+<h2>About me<span>.</span></h2>
+<div class="bio"><p>I'm a final-year computer science student in Jaipur. I like the questions that come up when a model meets real data. How do you find the right jacket when a search gets the color wrong? Which traffic images are worth a human reviewer’s time?</p>
+<p>Those questions shape how I build search systems, annotation tools and the APIs behind them.</p>
+<div class="edu"><i data-icon="cap"></i><div><h3>JECRC University, Jaipur</h3>B.Tech in Computer Science and Engineering (AI &amp; ML)<br>2023 – 2027 · Expected graduation in 2027</div></div>
+<div class="edu"><i data-icon="star"></i><div><h3>NASA Space Apps Challenge</h3>2024 Global Nominee for Agriaura, an agricultural AI project</div></div>
+<a class="textlink" href="https://codolio.com/profile/ankush_choudhary76"><i data-icon="code"></i>Coding profile</a>
+</div></section>
+<section id="contact"><div class="wrap block">
+<div class="kicker">Contact</div><h2>Let's work together<span>.</span></h2>
+<p>I'm looking for internships and early-career roles in AI and software engineering.</p>
+<div class="mail"><a href="mailto:ankushchoudhary8302@gmail.com">ankushchoudhary8302@gmail.com</a><button id="copy" class="icon" aria-label="Copy email address"><i data-icon="copy"></i></button></div><div role="status" id="status"></div>
+</div></section>
+</main>
+<footer class="wrap"><span>© 2027 Ankush Choudhary</span><a href="https://github.com/Ankush-choudhary76">GitHub</a><a href="https://www.linkedin.com/in/ankush-choudhary-537939372/">LinkedIn</a><a href="Ankush-Portfolio.zip" download>Source code</a><a href="#home">Back to top</a></footer>
+<dialog id="project" aria-labelledby="projectname"><button class="icon close" aria-label="Close details"><i data-icon="close"></i></button><div id="detail"></div></dialog>
+</body></html>
