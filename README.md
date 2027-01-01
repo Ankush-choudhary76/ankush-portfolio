@@ -1,6 +1,6 @@
 # Ankush Choudhary | Portfolio and Agent Lab
 
-**Live portfolio:** [ankush-choudhary-ml.artfulfjord256.chatgpt.site](https://ankush-choudhary-ml.artfulfjord256.chatgpt.site)
+**Live portfolio:** [ankush-choudhary-ml.artfulfjord256.chatgpt.site](https://ankush-portfolio-plum.vercel.app/)
 
 Use Node.js 22.14 or newer and Python 3. No npm dependencies are required.
 
